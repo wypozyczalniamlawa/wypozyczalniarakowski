@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wypozyczalniamlawa.com.pl/sitemap.xml
